@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the accompanying preprint using the preferred citation."
 type: software
 title: "Finite-type domains with Bergman projection bounded only on L²"
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-12-28
 authors:
   - family-names: Wu
@@ -33,5 +33,5 @@ preferred-citation:
   year: 2026
   month: 12
   date-released: 2026-12-28
-  version: 1.0.0
+  version: 1.0.1
   url: "https://github.com/zxcipo753/finite-type-bergman-projection-l2-only-counterexample"

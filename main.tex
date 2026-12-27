@@ -602,8 +602,11 @@ inequality for finite matrices. The estimates for all scales and
 exponents, the passage to a single input and the localization argument
 are proved analytically above.
 
+\subsection*{Formalization}
+A companion Lean~4 archive (\texttt{finite-type-bergman-l2-only-lean4-v101.tar.gz}) accompanies this preprint and provides a partial machine-checked formalization of the core Lebesgue moment asymptotics (\texttt{Bergman.ratio\_estimate}) and dual rank-one test failure (\texttt{Bergman.rank\_one\_failure}) on the complete Reinhardt domain, without custom axioms beyond Lean's standard logical foundations. The identification of the Bergman projection on the selected character, the full geometric conclusions, and the localization theorem remain proved analytically in the text and are not yet formalized in Lean; see \texttt{README.md} and \texttt{SCOPE.md} inside the archive for the exact scope.
+
 \subsection*{Author contributions and use of AI}
-Peiwei Wu and Qian Peng conceived the research program, shaped the mathematical framework and proof strategy, reviewed and revised the manuscript, and take responsibility for the content of the paper. AI assistants (Antigravity and Codex) contributed to proof exploration, verification scripting, and manuscript drafting.
+Peiwei Wu and Qian Peng conceived the research program, shaped the mathematical framework and proof strategy, reviewed and revised the manuscript and the Lean 4 formalization scope, and take responsibility for the content of the paper. AI assistants (Antigravity and Codex) contributed to proof exploration, Lean 4 formalization, verification scripting, and manuscript drafting.
 
 \begin{thebibliography}{10}
 \setlength{\itemsep}{3pt}

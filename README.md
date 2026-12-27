@@ -62,3 +62,7 @@ To check the distributed files before rebuilding, run the following command. A n
 ~~~sh
 shasum -a 256 -c SHA256SUMS.txt
 ~~~
+
+## Lean 4 formalization (partial)
+
+The companion archive `finite-type-bergman-l2-only-lean4-v101.tar.gz` provides a partial Lean 4 formalization of the core Lebesgue moment ratio estimate (`Bergman.ratio_estimate`) and rank-one dual test failure (`Bergman.rank_one_failure`) with zero custom axioms. Full geometric conclusions and localization remain proved analytically; see `LEAN_BUNDLE/SCOPE.md` inside the archive.
