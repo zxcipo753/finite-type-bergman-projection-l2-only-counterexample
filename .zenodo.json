@@ -1,0 +1,32 @@
+{
+  "title": "Finite-type domains with Bergman projection bounded only on L²",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-28",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Wu, Peiwei",
+      "orcid": "0009-0008-3096-1669"
+    },
+    {
+      "name": "Peng, Qian",
+      "orcid": "0009-0009-2486-2485"
+    }
+  ],
+  "description": "<p>In each complex dimension n ≥ 3, two bounded pseudoconvex domains with real-analytic boundary of maximum D’Angelo 1-type eight have unweighted Bergman projection bounded on L<sup>p</sup> exactly for p = 2.</p><p>On a complete Reinhardt domain the projection norm on the character of z₂w₁<sup>N</sup> has order N<sup>|1/2 − 1/p|/8</sup>/(1 + log N) for each fixed p ≠ 2. The conjugate moments select opposite ends of a segment of radial scales. A series of distinct characters yields an individual input for each such exponent. Below 2 the input lies outside L² and the projection is interpreted by its kernel integral.</p><p>Compression to interior Reinhardt sets gives a second domain with exactly one weakly pseudoconvex boundary point. A comparison with a convex domain shows that the same weak locus and maximum type also permit the full open range.</p>",
+  "keywords": [
+    "Bergman projection",
+    "Lp regularity",
+    "pseudoconvex domains",
+    "D'Angelo type",
+    "Reinhardt domains"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/zxcipo753/finite-type-bergman-projection-l2-only-counterexample",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
