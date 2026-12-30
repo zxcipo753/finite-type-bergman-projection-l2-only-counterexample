@@ -1,9 +1,9 @@
 {
-  "title": "Finite-type domains with Bergman projection bounded only on L\u00b2",
+  "title": "Finite-type domains with Bergman projection bounded only on L²",
   "upload_type": "publication",
   "publication_type": "preprint",
   "publication_date": "2026-12-28",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "creators": [
     {
       "name": "Wu, Peiwei",
@@ -14,7 +14,7 @@
       "orcid": "0009-0009-2486-2485"
     }
   ],
-  "description": "<p>In each complex dimension n \u2265 3, two bounded pseudoconvex domains with real-analytic boundary of maximum D\u2019Angelo 1-type eight have unweighted Bergman projection bounded on L<sup>p</sup> exactly for p = 2.</p><p>On a complete Reinhardt domain the projection norm on the character of z\u2082w\u2081<sup>N</sup> has order N<sup>|1/2 \u2212 1/p|/8</sup>/(1 + log N) for each fixed p \u2260 2. The conjugate moments select opposite ends of a segment of radial scales. A series of distinct characters yields an individual input for each such exponent. Below 2 the input lies outside L\u00b2 and the projection is interpreted by its kernel integral.</p><p>Compression to interior Reinhardt sets gives a second domain with exactly one weakly pseudoconvex boundary point. A comparison with a convex domain shows that the same weak locus and maximum type also permit the full open range.</p> Version 1.0.1 attaches a companion Lean 4 archive (finite-type-bergman-l2-only-lean4-v101.tar.gz) partially formalizing the core Lebesgue moment ratio estimate and rank-one dual failure on the complete Reinhardt domain with zero custom axioms; the full Bergman projection identification and localization theorems remain analytic.",
+  "description": "<p>In every complex dimension n ≥ 3, we construct bounded pseudoconvex domains with real-analytic boundary of maximum D’Angelo 1-type eight whose unweighted Bergman projections are bounded on L<sup>p</sup> exactly at p = 2. One example is complete Reinhardt and another has just one weak point.</p><p>For the character of z₂w₁<sup>N</sup>, the norm has order exp(x)/(1+x) uniformly over 1 ≤ p ≤ ∞, where x = |1/2 − 1/p|(log N)/8. A sharp equivalent for the excess over one describes the transition near 2. Individual inputs give failures of membership, with the interior kernel integral used below 2.</p><p>Version 1.1.0 adds the uniform asymptotics, a local criterion using the least squared norm for a prescribed Taylor coefficient, and a perturbation family. At each even maximum type from eight in dimension three and from six in higher dimensions, the strong range can drop from (1, ∞) to {2} under arbitrarily small smooth changes preserving the single weak point and its type.</p><p>The companion Lean 4 archive covers fixed finite-exponent moment bounds and rank-one tests. The identification with the Bergman operator, the localization theorem, varying exponents and perturbation estimates are proved analytically.</p>",
   "keywords": [
     "Bergman projection",
     "Lp regularity",

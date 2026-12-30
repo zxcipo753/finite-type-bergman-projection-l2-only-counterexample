@@ -11,6 +11,7 @@
   pdfsubject={Several complex variables and operator theory}}
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
 \newtheorem{proposition}[theorem]{Proposition}
 \newcommand{\C}{\mathbb C}
 \newcommand{\T}{\mathbb T}
@@ -34,16 +35,17 @@
 \maketitle
 \vspace{-1em}
 \begin{abstract}
-In each complex dimension \(n\ge3\) we construct two bounded pseudoconvex
-domains with real-analytic boundary of maximum D'Angelo \(1\)-type eight
-whose unweighted Bergman projections are bounded on \(L^p\) only for \(p=2\).
-The first domain is complete Reinhardt. On the angular character of
-\(z_2w_1^N\) the projection norm has order
-\(N^{|1/2-1/p|/8}/(1+\log N)\) for each fixed \(p\ne2\).
-The two conjugate moments concentrate at opposite ends of a segment of
-radial scales. Compressing the projection to a family of interior
-Reinhardt sets gives the second example, whose boundary has just one
-weakly pseudoconvex point.
+In each complex dimension \(n\ge3\) we construct bounded pseudoconvex
+domains of maximum D'Angelo \(1\)-type eight with real-analytic boundary
+whose unweighted Bergman projections are bounded on \(L^p\),
+\(1\le p\le\infty\), exactly for \(p=2\). One domain is complete
+Reinhardt. On the character of \(z_2w_1^N\) the norm has order
+\(e^x/(1+x)\) uniformly in \(p\) and \(N\ge2\), where
+\(x=|1/2-1/p|(\log N)/8\). As \(N\to\infty\) with \(x\) bounded,
+the norm is \(\sinh(x)/x+o(1)\), with value one at \(x=0\). Compression to interior
+Reinhardt sets gives an example with a single weak point. Even with that weak locus and
+type fixed, an arbitrarily small smooth perturbation can reduce
+the full open range to \(\{2\}\).
 \end{abstract}
 
 \section{The strong range}
@@ -59,7 +61,7 @@ means that some \(C_{p,G}<\infty\) satisfies
 For \(p<\infty\) this is equivalent to the existence of a bounded extension
 to \(L^p(G)\), by density. Put
 \(I(G)=\{p\in(1,\infty):\eqref{eq:strong}\text{ holds}\}\).
-All norms use unweighted volume.
+Unless a density is specified, all norms use Lebesgue volume.
 
 \begin{theorem}\label{thm:omega}
 Let \(k=n-2\ge1\). The domain
@@ -70,7 +72,7 @@ Let \(k=n-2\ge1\). The domain
 is bounded, complete Reinhardt and pseudoconvex, with real-analytic
 boundary of maximum D'Angelo \(1\)-type \(8\). Its strong range is
 \(I(\Om)=\{2\}\), and both strong endpoint estimates fail.
-For \(m_N=z_2w_1^N\), let \(R_p(N)\) be the best constant
+For \(m_N=z_2w_1^N\), \(N\) a positive integer, let \(R_p(N)\) be the best constant
 in \eqref{eq:strong} on functions transforming under coordinate rotations
 as \(m_N\) does. For every fixed \(1\le p\le\infty\), \(p\ne2\),
 \begin{equation}\label{eq:char}
@@ -78,24 +80,27 @@ as \(m_N\) does. For every fixed \(1\le p\le\infty\), \(p\ne2\),
  \qquad \delta_p=\frac18\left|\frac12-\frac1p\right|,\qquad N\ge2,
 \end{equation}
 where \(1/\infty=0\), while \(R_2(N)=1\).
-For each \(p>2\) there is an \(f\in L^p(\Om)\) with \(P_\Om f\notin L^p(\Om)\).
+For each \(2<p\le\infty\) there is an \(f\in L^p(\Om)\) with \(P_\Om f\notin L^p(\Om)\).
 For each \(1\le p<2\) there is an \(f\in L^p(\Om)\setminus L^2(\Om)\)
 whose Bergman kernel integral exists everywhere in \(\Om\) and does
 not belong to \(L^p(\Om)\).
 \end{theorem}
-\newpage
-Theorem~\ref{thm:omega} answers the universal assertions in
-Zeytuncu's Questions 2, 3 and 5 \cite[\S5]{Z} negatively.
-A smooth bounded pseudoconvex domain need not admit any interval
-about \(2\). Neither finite type in dimension \(n>2\) nor the complete
-Reinhardt property guarantees the full range.
 
-Theorem~\ref{thm:local} localizes the obstruction to one weak point.
-Thus in each dimension \(n\ge3\) the intersection of \(I(G)\) over
-smooth bounded pseudoconvex domains of finite type is \(\{2\}\),
-even with strict pseudoconvexity required off one point.
-The general classification asked for in Question 3 remains open,
-including the case of arbitrary finite-type domains.
+Theorem~\ref{thm:omega} answers the universal form of Zeytuncu's
+Question~2 \cite[\S5]{Z} negatively. Even for a smooth bounded
+pseudoconvex domain the strong range need not contain an interval
+about \(2\). The same example answers Question~5 and the finite-type
+subquestion of Question~3 negatively. The general classification
+in Question~3 is beyond the scope of this paper.
+
+Theorem~\ref{thm:local} isolates the obstruction at one weak boundary
+point. In particular, in each dimension \(n\ge3\) the intersection
+of the strong ranges over smooth bounded pseudoconvex domains of
+finite type is \(\{2\}\), even under strict pseudoconvexity off one
+point. Theorem~\ref{thm:transition} gives the exact asymptotics
+behind \eqref{eq:char} for varying \(p\). Corollary~\ref{cor:jump}
+exhibits the jump from the full range to \(\{2\}\) in a polynomial
+family of domains.
 
 \subsection*{Comparison with known estimates}
 For smooth bounded pseudoconvex domains of finite type the full range
@@ -109,20 +114,34 @@ Barrett's smooth bounded example in \(\C^2\) exhibiting irregularity
 of the Bergman projection \cite{Bar} is nonpseudoconvex.
 Edholm and McNeal \cite[Theorem~1.2]{EM} obtained the singleton range
 for generalized Hartogs triangles of irrational exponent, which have a
-boundary singularity. On smooth complete Reinhardt domains
+boundary singularity. On smooth bounded complete Reinhardt domains
 \v{C}u\v{c}kovi\'c and Zeytuncu \cite{CZ} obtained the singleton range
-for projections with exponentially decaying weights. In our setting every
-holomorphic monomial is a polynomial and belongs to every \(L^p\).
+with weights \(\exp(1/\rho)\) for multiradial defining functions
+\(\rho<0\) inside. On \(\Om\) every holomorphic monomial is a
+polynomial and belongs to every \(L^p\).
 Yet \(R_p(N)\) diverges for every fixed \(p\ne2\).
 
-Both defining functions below are plurisubharmonic. Thus the
+The defining functions of \(\Om\) and \(D_*\) are plurisubharmonic. Thus the
 Boas--Straube theorem \cite{BS} gives exact regularity of the Bergman
 projection in the \(L^2\)-Sobolev scale on these examples. In
 \eqref{eq:strong} one varies \(p\) without putting derivatives on the
-right. For the distinct problem of bounded solvability of the
-\(\bar\partial\)-equation, Du \cite{Du} used a singular curve to produce
-a finite-type obstruction. Here the geometry is encoded by the
-conjugate moments of a single monomial.
+right. Moreover, Catlin's finite-type theorem \cite{Cat} gives a positive
+subelliptic gain on \((0,1)\)-forms. A finite covering and interior
+estimates give compactness of the form-domain embedding by Rellich's
+theorem, hence compactness of the \(\bar\partial\)-Neumann operator.
+Thus compactness alone forces no additional strong exponent in the
+last part of \cite[\S5, Question~6]{Z}.
+
+Du \cite[Theorem~1.1]{Du} used a singular curve to obstruct bounded
+solvability of \(\bar\partial\) on finite-type domains. That problem
+allows arbitrary solutions. Here we study the orthogonal projection.
+The companion paper \cite[\S I]{WP} reproduces the two volume examples,
+the fixed-exponent calculation and the compression argument, including
+the observation on comparable densities. It extends the analysis to
+surface area and studies the range dichotomy under Reinhardt symmetry.
+Here we also give a local criterion, resolve the transition as
+\(p\to2\) and quantify the effect of a small mixed term.
+No result from either preprint enters our proofs.
 
 \subsection*{Why two scales occur}
 A high power of \(w_1\) concentrates near \(|w_1|=1\). In the squared
@@ -139,7 +158,16 @@ For the \(r\)-th moment the cost is \(X+(1+r/2)Y\).
 As \(r\) crosses 2, the preferred endpoint changes. Using a single
 scale for both conjugate exponents would cancel precisely the power
 in \eqref{eq:char}. We compute the sublevel integrals directly to
-account also for the logarithm at \(r=2\).
+account also for the logarithm at \(r=2\). At the transition the
+whole segment contributes, with asymptotically uniform mass in \(Y\).
+
+There is a way to keep this calculation when the domain loses its
+rotations. Rotate on a smaller set, both before and after applying the
+projection on the larger domain. The result is a multiple of a
+rank-one projection. The multiplier is the ratio of the least squared
+\(L^2\) norms needed on the two domains to prescribe one Taylor
+coefficient. A holomorphic function concentrated near the weak point
+keeps this ratio away from zero.
 
 \section{Geometry and angular projections}
 
@@ -154,8 +182,8 @@ holomorphic curve germs. The numerator uses total degree in
 \begin{lemma}\label{lem:type}
 Suppose \(\rho=\norm{\Phi}^2+\operatorname{Re} h\) with \(\Phi,h\)
 holomorphic, and the components of \(\Phi\) include \(z_1^4,z_2^4\)
-and all other coordinates linearly. At every smooth point of
-\(\{\rho=0\}\) the type is at most \(8\).
+and all other coordinates linearly. At every point of
+\(\{\rho=0\}\) where \(d\rho\ne0\) the type is at most \(8\).
 \end{lemma}
 \begin{proof}
 Write \(\Phi\circ\gamma=\Phi(a)+A_s\zeta^s+\cdots\), \(A_s\ne0\).
@@ -306,8 +334,14 @@ Indeed \(L-1\ge rN/2\), and after \(x=Nh\) the remaining majorant
 \(e^{-rx/2}x^{a_r}(1+|\log x|)\) is integrable on \((0,\infty)\).
 The prefactor in \eqref{eq:simplex} is comparable to \(N^{-k}\).
 
-Finally, \(|m_N|\le v^{1/2}e^{-Nv^4/2}\lesssim N^{-1/8}\).
-For the reverse bound take \(z_1=0\), \(|z_2|^8=1/(2N)\),
+Finally, maximizing \(s^{1/8}(1-s)^{N/2}\) for
+\(s=|z_2|^8\) gives the exact supremum
+\[
+ \norm{m_N}_\infty=(4N+1)^{-1/8}
+              \left(\frac{4N}{4N+1}\right)^{N/2}.
+\]
+Indeed the maximum on the closure is approached from inside with
+\(z_1=0\) and \(w_i=0\) for \(i>1\). For a convenient lower bound take \(z_1=0\), \(|z_2|^8=1/(2N)\),
 \(|w_1|^2=1-1/N\) and all other coordinates zero. This interior
 point gives \(|m_N|\ge e^{-1}(2N)^{-1/8}\).
 \end{proof}
@@ -346,7 +380,9 @@ Thus for \(1<p<\infty\), \(p\ne2\),
                  \frac{N^{\delta_p}}{1+\log N}.
 \end{equation}
 For \(p=1,\infty\) the corresponding constant is
-\(2c_{1,k}e^{-1}2^{-1/8}\). No uniformity as \(p\to2\) is claimed.
+\(2c_{1,k}e^{-1}2^{-1/8}\). The estimate \eqref{eq:constant} is useful
+for fixed \(p\). For the transition at \(2\) see
+Theorem~\ref{thm:transition}.
 
 \subsection*{A single input for each exponent}
 Every test so far has polynomial output. To obtain an individual
@@ -405,41 +441,40 @@ on the whole domain controls how much of the selected character survives
 the projection.
 
 \begin{lemma}[Compression]\label{lem:comp}
-Let \(U\subset D\) be bounded domains, with \(U\) complete Reinhardt
-in translated coordinates. Let \(m\) be a monomial in these coordinates
-and \(Q\) its angular projection on \(U\). Suppose \(g\in A^2(D)\) and
-\(Q(g|_U)=m\). For \(1<p<\infty\), \(q=p/(p-1)\), any constant in
-\eqref{eq:strong} on \(D\) satisfies
+Let \(U\subseteq D\) be bounded domains, with \(U\) complete Reinhardt
+in translated coordinates. Let \(Q\) select the character of a
+monomial \(m\) on \(U\), and let \(J\) extend by zero to \(D\).
+Put
+\[
+ E_D(m)=\inf\{\norm g_{2,D}^2:g\in A^2(D),\ Q(g|_U)=m\}.
+\]
+Then \(E_U(m)=\norm m_{2,U}^2\) and
+\[
+ QJ^*P_DJQ=\frac{E_U(m)}{E_D(m)}\,\Pi_m.
+\]
+For \(1\le p\le\infty\), \(1/p+1/q=1\), the strong norm of this
+compression on \(U\) is
 \begin{equation}\label{eq:comp}
- C_{p,D}\ \ge\
- \frac{\norm m_{p,U}\norm m_{q,U}}{\norm g_{2,D}^2}.
+ \frac{\norm m_{p,U}\norm m_{q,U}}{E_D(m)}\ \le\ C_{p,D}
 \end{equation}
-The estimate already holds for the ratio on the zero extension of
-\eqref{eq:test}, measuring the output only on \(U\).
+whenever \eqref{eq:strong} holds on \(D\). The lower bound uses
+inputs supported in \(U\) and measures their output only on \(U\).
 \end{lemma}
 \begin{proof}
-Let \(J\) extend by zero from \(U\) to \(D\). Its Hilbert adjoint
-\(J^*\) restricts to \(U\). On \(L^2(U)\) the operator
-\[
- T=QJ^*P_DJQ=(P_DJQ)^*(P_DJQ)
-\]
-is positive and self-adjoint. Its range lies in \(\C m\), since
-restriction preserves holomorphicity and \(Q A^2(U)=\C m\).
-Self-adjointness makes \(T\) vanish on \(m^\perp\), so \(T=\lambda\Pi_m\)
-with \(0\le\lambda\le1\). Now
-\[
- \lambda\norm m_{2,U}^2=\norm{P_DJm}_{2,D}^2
- \ge\frac{|\langle Jm,g\rangle_D|^2}{\norm g_{2,D}^2}
- =\frac{\norm m_{2,U}^4}{\norm g_{2,D}^2},
-\]
-where we used \(P_Dg=g\) and \(Q(g|_U)=m\). Since \(Qf_m=f_m\),
-contractivity of \(Q\) and Lemma~\ref{lem:mode} give
-\[
- \frac{\norm{P_DJf_m}_{p,U}}{\norm{Jf_m}_{p,D}}
- \ge\frac{\norm{Tf_m}_{p,U}}{\norm{f_m}_{p,U}}
- =\lambda\,\frac{\norm m_{p,U}\norm m_{q,U}}{\norm m_{2,U}^2}.
-\]
-This proves the claim, including the case of infinite output norm.
+For \(g\in A^2(D)\) write \(Q(g|_U)=\ell(g)m\).
+The functional \(\ell\) is bounded by \(\norm m_{2,U}^{-1}\)
+and \(\ell(m)=1\). Let \(h\in A^2(D)\) represent it, so
+\(\ell(g)=\langle g,h\rangle_D\). Cauchy--Schwarz, with equality
+at \(h/\norm h_{2,D}^2\), gives \(E_D(m)=\norm h_{2,D}^{-2}\).
+On \(U\) the monomial itself minimizes the norm by orthogonality.
+
+Pairing with arbitrary \(g\in A^2(D)\) gives
+\(P_DJQ f=\langle f,m\rangle_U h\) for \(f\in L^2(U)\).
+Since \(J^*\) restricts to \(U\) and \(\ell(h)=\norm h_{2,D}^2\),
+the identity follows. Now use Lemma~\ref{lem:mode} and contractivity
+of \(Q\), restriction and zero extension. In particular the tests
+in \eqref{eq:test} attain the compressed norm for \(1<p<\infty\),
+and the phase tests of Lemma~\ref{lem:mode} give the endpoint bounds.
 \end{proof}
 
 Use coordinates \((z_1,z_2,\eta,w)\in\C^2\times\C^{n-3}\times\C\),
@@ -459,29 +494,36 @@ is bounded and pseudoconvex with real-analytic boundary. Its only
 weakly pseudoconvex boundary point is the origin, of D'Angelo \(1\)-type
 \(8\). One has \(I(D_*)=\{2\}\).
 
-More generally, let \(D\) be a bounded domain in
-\(\{\operatorname{Re}w>0\}\). Suppose there are \(b,B,t_0>0\) such that
-\begin{align}
- U_t:=\{H<bt,\ |w-t|<t/2\}&\subset D\qquad(0<t<t_0),\label{eq:in}\\
- H&\le B|w|\quad\text{on } D\cap\{|w|<t_0\}.\label{eq:out}
-\end{align}
-Then \(I(D)=\{2\}\). In both assertions the strong \(L^1\) and
-\(L^\infty\) estimates also fail.
+More generally, let \(D\subset\C^n\) be a bounded domain.
+For some \(b,B>0\) suppose that along a sequence \(t\downarrow0\)
+\begin{equation}\label{eq:in}
+ U_t:=\{H<bt,\ |w-t|<t/2\}\subset D .
+\end{equation}
+Suppose also that
+\begin{equation}\label{eq:out}
+ H\le B|w|\quad\text{on }D\cap V .
+\end{equation}
+Either of the following settings suffices.
+\begin{enumerate}
+\item \(D\subset\{\operatorname{Re}w>0\}\) and
+\(V=\{|w|<t_0\}\) for some \(t_0>0\).
+\item \(D\) is pseudoconvex, \(0\in\partial D\) is a \(C^1\)
+boundary point and \(V\) is a neighborhood of \(0\).
+\end{enumerate}
+Then \(I(D)=\{2\}\). In all these assertions the strong \(L^1\)
+and \(L^\infty\) estimates fail as well.
 \end{theorem}
 
 \begin{proof}
-We begin with the general case. The coordinates
-\((z_1,z_2,\eta,w-t)\) make \(U_t\) complete Reinhardt.
-Apply Lemma~\ref{lem:comp} with
+In the general case \(U_t\) is complete Reinhardt in
+\((z_1,z_2,\eta,w-t)\). We prescribe the coefficient of \(m=z_2\).
+Consider the function
 \[
- m=z_2,\qquad g_t=z_2\left(\frac{2t}{t+w}\right)^{n+1}.
+ g_t=z_2\left(\frac{2t}{t+w}\right)^{n+1}.
 \]
-The supporting half-plane ensures that \(g_t\) is holomorphic and
-bounded on \(D\). On \(|w-t|<t/2\) its scalar factor has a Taylor
-series in \(w-t\) with constant term one. Thus the required component
-is \(m\). This is where we use a global supporting half-plane.
-Finite type alone does not supply such a support, as illustrated by
-the Kohn--Nirenberg example \cite{KN}.
+On \(U_t\) its selected coefficient is one by evaluation of the
+scalar factor at \(w=t\). We first estimate its cost where it is
+holomorphic, then show how to pass from a local to a global function.
 
 \emph{Local moments.}
 For small \(t>0\) and \(0<r<\infty\),
@@ -495,72 +537,86 @@ The disk and ball contribute \(t^2\) and \(t^{n-3}\) up to constants.
 Lemma~\ref{lem:sublevel} supplies the remaining factor in
 \eqref{eq:localmom}.
 
-\emph{The cost on the larger domain.}
-We claim
-\begin{equation}\label{eq:global}
- \norm{g_t}_{2,D}^2\lesssim t^n(1+|\log t|).
-\end{equation}
-For small \(s>0\), the outer condition \eqref{eq:out} and
-Lemma~\ref{lem:sublevel} imply
+\emph{Separation from the pole.}
+In the first setting take \(W=\C^n\). Then
+\(|t+w|^2\ge t^2+|w|^2\) throughout \(D\). In the second we claim
+that on \(D\cap W\), for a fixed small ball \(W\Subset V\) about
+zero,
 \[
- V(s):=\int_{D\cap\{|w|\le s\}}|z_2|^2\dV
- \lesssim s^2 s^{n-3} A_2(Bs)
- \lesssim s^n(1+|\log s|).
+ |t+w|\gtrsim t+|w|.
 \]
-The last bound extends to all \(s>0\) by boundedness of \(D\),
-after increasing its constant. Since
-\(|t+w|^2=t^2+2t\operatorname{Re}w+|w|^2\ge t^2+|w|^2\),
-the part of the integral with \(|w|\le t\) costs at most
-\(2^{2(n+1)}V(t)\). On \(2^jt<|w|\le2^{j+1}t\) the squared scalar
-factor is at most \(2^{2(n+1)}2^{-2j(n+1)}\). The sum over these annuli
-is bounded up to constants by
-\[
- \sum_{j\ge0}2^{-2j(n+1)}V(2^{j+1}t)
- \lesssim t^n\sum_{j\ge0}2^{-(n+2)j}(1+|\log t|+j)
- \lesssim t^n(1+|\log t|).
-\]
-This proves \eqref{eq:global}, including the contribution from outside
-the region of validity of \eqref{eq:out}.
+Write \(Z=(z_1,z_2,\eta)\), \(w=x+iy\), and let \(\rho<0\) define
+\(D\) near zero with \(d\rho(0)\ne0\).
+By \eqref{eq:out}, \(\rho(Z,0)\ge0\) with equality at zero.
+Thus \(d_Z\rho(0)=0\). By \eqref{eq:in},
+\(d\rho(0)\) is nonpositive on the disk of normal directions
+\(|w-1|<1/2\), so \(\rho_x(0)<0\). Shrinking \(W\), for \(x\le0\)
+we get \(\rho(Z,w)\ge c|x|-C|y|\) by integration along coordinate
+segments. Inside \(D\) this gives \(|w|\lesssim |y|\le |t+w|\)
+when \(x\le0\). Since \(t\le |t+w|+|w|\), this proves the claim. Thus the proof needs no global
+support in the second setting. Finite type alone does not guarantee
+a holomorphic support function \cite{KN}.
 
-In particular, \(\norm{g_t}_{2,D}^2\lesssim\norm m_{2,U_t}^2\),
-so the coefficient \(\lambda\) in Lemma~\ref{lem:comp} stays bounded
-away from zero. For \(1<p<\infty\), \(p\ne2\), equations
-\eqref{eq:comp}, \eqref{eq:localmom} and \eqref{eq:global} give
+\emph{The cost of the coefficient.}
+By \eqref{eq:out} and Lemma~\ref{lem:sublevel}, for small \(s>0\)
+\[
+ V_W(s):=\int_{D\cap W\cap\{|w|\le s\}}|z_2|^2\dV
+ \lesssim s^2s^{n-3} A_2(Bs)\lesssim s^n(1+|\log s|).
+\]
+Boundedness extends the last bound to every \(s>0\).
+Splitting at \(t\) and then into dyadic annuli gives
+\begin{align*}
+ \norm{g_t}_{2,D\cap W}^2
+ &\lesssim V_W(t)+\sum_{j\ge0}2^{-2j(n+1)}V_W(2^{j+1}t)\\
+ &\lesssim t^n\sum_{j\ge0}2^{-(n+2)j}(1+|\log t|+j)
+ \lesssim t^n(1+|\log t|).
+\end{align*}
+In the first setting this already gives the desired global function.
+
+In the second choose \(\chi\in C^\infty_c(W)\) equal to one near
+zero, hence on \(U_t\) for small \(t\). On \(D\cap\operatorname{supp}
+\bar\partial\chi\), \(|w|\) is bounded below by \eqref{eq:out},
+since \(H\to0\) forces \(Z\to0\). Extend \(\chi g_t\) by zero
+outside \(W\) in \(D\). Its \(\bar\partial\) is a closed
+\((0,1)\)-form of \(L^2\) norm \(O(t^{n+1})\). H\"ormander's
+estimate \cite[Theorem~4.4.2]{Hor} with zero weight on the bounded
+pseudoconvex domain \(D\) gives a solution (the factor
+\((1+\norm{(Z,w)}^2)^{-2}\) is bounded away from zero on \(D\))
+\[
+ \bar\partial u_t=\bar\partial(\chi g_t),\qquad
+ \norm{u_t}_{2,D}=O(t^{n+1}).
+\]
+On \(U_t\) we have \(\bar\partial u_t=0\), so \(u_t\) has a holomorphic representative. Its selected
+coefficient there is \(o(1)\), since its modulus is at most
+\(\norm{u_t}_{2,D}/\norm m_{2,U_t}\) by \eqref{eq:localmom}.
+Dividing \(\chi g_t-u_t\) by its coefficient \(1+o(1)\)
+therefore produces a global holomorphic competitor. In either setting
+\begin{equation}\label{eq:global}
+ \norm m_{2,U_t}^2\le E_D(m)\lesssim
+ t^n(1+|\log t|)\asymp\norm m_{2,U_t}^2 .
+\end{equation}
+
+For \(p\ne2\), a strong estimate would imply by \eqref{eq:comp}
 \[
  C_{p,D}\gtrsim
  \frac{t^{(n-1+a_p)/p+(n-1+a_q)/q-n}}{1+|\log t|}
  =\frac{t^{-\delta_p}}{1+|\log t|}.
 \]
-The equality is the cancellation in \eqref{eq:gain}. As \(t\downarrow0\)
-this contradicts any finite bound.
-
-\emph{Strong endpoints.}
-An \(L^1\) estimate would give an \(L^\infty\) estimate by testing
-\(\langle P_D f,h\rangle=\langle f,P_D h\rangle\) for bounded \(f,h\)
-and using density of bounded functions in \(L^1\). If the \(L^\infty\)
-bound were \(M\), split a bounded \(f\) at height \(s/(2M)\).
-The projection of the smaller part is bounded by \(s/2\), and the
-\(L^2\) estimate for the other part yields
-\[
- |\{|P_D f|>s\}|\le 4s^{-2}\int_{\{|f|>s/(2M)\}}|f|^2\dV .
-\]
-Integrating against \(p s^{p-1}\dd s\) and interchanging the nonnegative
-integrals gives, for \(p>2\),
-\[
- \norm{P_D f}_p^p\le\frac{4p(2M)^{p-2}}{p-2}\norm f_p^p .
-\]
-Truncation gives the same bound on \(L^p\), since convergence there
-implies \(L^2\) convergence. This contradicts the preceding estimates.
+Here the term with infinite exponent means \(1/8\), since
+\(\norm{z_2}_{\infty,U_t}=(bt)^{1/8}\).
+The equality follows from \eqref{eq:gain} and its endpoint calculation.
+The right side diverges along the given sequence.
 
 \emph{The domain with one weak point.}
-For \(D_*\), completing the square gives
-\(|w-1|^2+H<1\). Thus \(D_*\) is bounded, lies in the required
+For \(D_*\) the defining inequality reads
+\(|w-1|^2+S|w|^2+H<1\). Thus \(D_*\) is bounded, lies in the required
 half-plane and satisfies \eqref{eq:out} with \(B=2\).
 Simultaneously contracting \(z_1,z_2,\eta\) at fixed \(w\) preserves
 membership and joins every point to the disk \(|w-1|<1\) on the
 \(w\)-axis. For \eqref{eq:in} take \(b=1/2\), \(0<t<1/64\).
 On \(U_t\) we have \(S\le6\), \(2\operatorname{Re}w>t\), and
-\((1+S)|w|^2\le63t^2/4<t/2\). This proves the inclusion.
+\((1+S)|w|^2\le63t^2/4<t/2\). This proves the inclusion in the first
+setting, without using any \(\bar\partial\) estimate.
 
 Let \(\rho_*=(1+S)|w|^2+H-2\operatorname{Re}w\).
 On the zero level, \(w=0\) forces the origin, where
@@ -581,34 +637,338 @@ Common rotations of \(z_1,z_2\) still preserve \(D_*\), but separate
 rotations need not. For example, \((1/2,-1/2,0,1)\) belongs to \(D_*\)
 while \((1/2,1/2,0,1)\) does not.
 
-\subsection*{A comparison with the same weak locus}
-One weak point of type \(8\) is compatible with the full range as well.
-In \((z,w)\in\C^{n-1}\times\C\) consider the convex domain
+\subsection*{Changing the volume density}
+The singleton ranges in Theorems~\ref{thm:omega} and~\ref{thm:local}
+persist for the orthogonal Bergman projection defined with
+\(d\mu=\omega\,dV\), where \(0<c\le\omega\le C<\infty\) almost
+everywhere. No symmetry of \(\omega\) is required. Indeed replace
+\(Jf\) in Lemma~\ref{lem:comp} by \(Jf/\omega\), from unweighted
+\(U\) into \(L^2(D,\mu)\). Its adjoint is still ordinary restriction.
+The proof of \eqref{eq:comp} gives the same norm formula, with
+\(E_D(m)\) replaced by the weighted infimum, at most \(C E_D(m)\). The two transfer maps have \(L^p\) norms at most
+\(c^{-1/q}\) and \(c^{-1/p}\), respectively. Thus the original
+lower bound survives with a factor \(c/C\). For \(\Om\) take
+\(U=D=\Om\) and \(m=m_N\).
+
+\section{The transition at the Hilbert exponent}
+
+The logarithm in \eqref{eq:char} comes from a whole segment of
+minimizers. To see how this segment enters the norm when \(p\) moves
+with \(N\), put
 \[
- |w|^2+(\norm z^2+|w|^2)^4<2\operatorname{Re}w .
+ L=\log N,\qquad X=\delta_p L,\qquad
+ \mathcal S(x)=\frac{\sinh x}{x},\qquad \mathcal S(0)=1 .
 \]
-It is bounded and smooth by the same radial derivative argument.
-The eighth power of the Euclidean norm has positive definite Levi
-form off zero. At zero the \(z\)-directions are null, and expansion
-of the fourth power into squared monomials gives type at most \(8\)
-by the argument of Lemma~\ref{lem:type}, with equality on a \(z\)-axis.
-The full range now follows from \cite{MS}. Thus even the location and
-type of the unique weak point leave room for both behaviors.
+For \(1\le r<\infty\) let \(d_r=r/2-1\) and set
+\[
+ \mathcal G_r=\begin{cases}
+ \Gamma(1-d_r/8)\Gamma(1+d_r/2),& r\le2,\\
+ \Gamma(1+d_r/4),& r>2,
+ \end{cases}
+ \qquad
+ b_r=\left[(2/r)^{k+1+a_r}\mathcal G_r\right]^{1/r}.
+\]
+Thus \(b_2=1\). Set \(b_\infty=(4e)^{-1/8}\), the limit by
+Stirling's formula.
 
-\subsection*{Verification}
-The accompanying script checks finite instances of the simplex formula,
-the radial exponents, rational lower bounds and the compression
-inequality for finite matrices. The estimates for all scales and
-exponents, the passage to a single input and the localization argument
-are proved analytically above.
+\begin{theorem}\label{thm:transition}
+For fixed \(k\), uniformly for \(1\le p\le\infty\), \(p\ne2\),
+and \(1/p+1/q=1\), as \(N\to\infty\),
+\begin{equation}\label{eq:sharp}
+ R_p(N)-1=(1+o(1))\,b_p b_q\bigl(\mathcal S(X)-1\bigr).
+\end{equation}
+In particular, \(R_p(N)\asymp_k e^X/(1+X)\) for all \(p\) and
+\(N\ge2\). Along sequences with \(N\to\infty\) and
+\(X\to x<\infty\) we have \(R_p(N)\to\mathcal S(x)\).
+If in addition \(0<X\to0\), the excess over one is asymptotic to \(X^2/6\).
+\end{theorem}
 
-\subsection*{Formalization}
-A companion Lean~4 archive (\texttt{finite-type-bergman-l2-only-lean4-v101.tar.gz}) accompanies this preprint and provides a partial machine-checked formalization of the core Lebesgue moment asymptotics (\texttt{Bergman.ratio\_estimate}) and dual rank-one test failure (\texttt{Bergman.rank\_one\_failure}) on the complete Reinhardt domain, without custom axioms beyond Lean's standard logical foundations. The identification of the Bergman projection on the selected character, the full geometric conclusions, and the localization theorem remain proved analytically in the text and are not yet formalized in Lean; see \texttt{README.md} and \texttt{SCOPE.md} inside the archive for the exact scope.
+\begin{proof}
+Write \(A=L/4\), \(B=3L/8\), \(J(d)=\int_A^B e^{-dy}\dd y\).
+We first show, uniformly on compact subintervals of \(1\le r<\infty\),
+\begin{equation}\label{eq:profile}
+ M_r(N)=(1+o(1))\pi^n N^{-k-1}(2/r)^{k+a_r}\mathcal G_r J(d_r).
+\end{equation}
+In \eqref{eq:simplex} take \(x=Nuv^2\), \(y=-\log v\).
+Writing \(c=r/2\), \(d=d_r\), the integral after the simplex
+prefactor becomes \(N^{-1}\int_{\mathbb R}e^{-dy}K_{N,r}(y)\dd y\),
+where
+\[
+ K_{N,r}(y)=\int_0^\infty
+ \left(1-\frac{x+e^{4(A-y)}+x^4e^{8(y-B)}}{N}\right)_+^{cN+k}\dd x.
+\]
+The three terms in the numerator describe the mixed monomial and
+the two ends of the segment, respectively.
+
+\emph{Exponents tending to \(2\).}
+On \([A,B]\), dropping the last two terms gives \(N/(cN+k+1)\)
+with an error bounded by
+\(C(e^{4(A-y)}+e^{8(y-B)})\). Indeed the derivative in the numerator
+is bounded in modulus by \(C e^{-x/2}\), and
+\((1+x^4)e^{-x/2}\) is integrable. For all \(y\), exponential
+majorization gives
+\[
+ K_{N,r}(y)\le C\min\{1,\exp(-e^{4(A-y)}/2),e^{-2(y-B)}\},
+\]
+where the last bound follows by scaling the quartic in \(x\).
+Thus for \(|d|\le1/2\) the total integrated error, including both
+tails, is \(O(e^{-dA}+e^{-dB})\). Dividing by \(J(d)\) costs at
+most \(O(|d|+1/L)\), by integrating the exponential explicitly.
+This proves \eqref{eq:profile} when \(r\to2\), since \(\mathcal G_2=1\).
+
+\emph{Exponents converging away from \(2\).}
+Use \(r,c,d\) also for their limits in the following limiting integrals.
+For \(d>0\) translate \(y=A+s\) and remove \(e^{-d_r A}\) before
+passing to the limit. The remaining integral tends to
+\[
+ \int_{\mathbb R}e^{-ds}c^{-1}e^{-ce^{-4s}}\dd s
+ =c^{-1-d/4}\Gamma(d/4)/4.
+\]
+For \(d<0\) translate \(y=B+s\) and remove \(e^{-d_r B}\).
+The limit is
+\[
+ \int_0^\infty\!\!\int_{\mathbb R}
+ e^{-ds-cx-cx^4e^{8s}}\dd s\dd x
+ =c^{-1-3d/8}\Gamma(-d/8)\Gamma(1+d/2)/8 .
+\]
+Here one first substitutes \(cx^4 e^{8s}\) in the inner integral.
+The bounds on \(K_{N,r}\) give integrable majorants in \(s\)
+in both cases, and \(e^{-x/2}\) suffices at fixed \(s\).
+Since \(J(d_r)\) is asymptotic to the removed factor divided by
+\(|d_r|\), the gamma recurrence and the simplex prefactor give
+\eqref{eq:profile}. The three limits cover every convergent sequence
+of finite exponents, proving compact uniformity.
+
+\emph{The supremum end.}
+For \(r>2\) put \(D_r(N)=\pi^{-n}N^{k+3/4+r/8}M_r(N)\).
+This is a moment of \(N^{1/8}|m_N|\) for a measure independent of \(r\).
+For each fixed \(r>2\), \eqref{eq:profile} gives
+\(D_r(N)\to D_r^*=(2/r)^{k+a_r}\mathcal G_r/d_r\).
+For \(r>j>3\), log convexity and the supremum bound give
+\[
+ D_j(N)^{(r-3)/(j-3)}D_3(N)^{-(r-j)/(j-3)}
+ \le D_r(N)\le D_3(N)\bigl(N^{1/8}\norm{m_N}_\infty\bigr)^{r-3}.
+\]
+Take \(r\)-th roots and let \(N,r\to\infty\), then \(j\to\infty\).
+Since \((D_j^*)^{1/j}\to b_\infty\) and
+\(N^{1/8}\norm{m_N}_\infty\to b_\infty\), this gives
+\(D_r(N)^{1/r}\to b_\infty\).
+
+\emph{Combining the moments.}
+For bounded \(p,q\), use
+\(J(d)=(L/8)e^{-d(A+B)/2}\mathcal S(dL/16)\).
+The center terms cancel because \(d_p/p=-d_q/q\). Hence
+\[
+ R_p(N)\sim
+ \prod_{r=p,q}\left[(2/r)^{k+a_r}\mathcal G_r\,
+                      \mathcal S(rX/2)\right]^{1/r}.
+\]
+For \(X\to\infty\), the identity
+\(\mathcal S(rX/2)=e^{rX/2}(1-e^{-rX})/(rX)\)
+gives \(R_p(N)\sim b_pb_q\,e^X/(2X)\).
+The same holds if \(p\to\infty\) or \(p=\infty\). Indeed the last
+step for \(D_p\) replaces the \(p\)-moment norm by
+\((b_\infty+o(1))N^{-1/8-(k+3/4)/p}\).
+For \(q\to1\), \eqref{eq:profile} supplies the other factor, with
+\(|d_q|=8q\delta_p\). After division by \(b_pb_q e^X/(2X)\)
+the result is \((1+o(1))(b_\infty/b_p)(16\delta_p)^{1/p}\to1\).
+The case \(q\to\infty\) follows by symmetry.
+For bounded \(X\), both exponents tend to \(2\), so
+\(R_p(N)=\mathcal S(X)+o(1)\).
+
+\emph{Resolving the excess near one.}
+Under the probability measure \(|m_N|^2dV/M_2(N)\) let
+\(Y=-2\log|m_N|/L\), ignoring the null zero set. For fixed real \(a\) and sufficiently large \(N\),
+\[
+ \mathbb E e^{-aY}=\frac{M_{2+2a/L}(N)}{M_2(N)}
+ \longrightarrow 8\int_{1/4}^{3/8}e^{-ay}\dd y
+\]
+by \eqref{eq:profile}. In particular
+\(\operatorname{Var}(Y)\to (1/8)^2/12\).
+Indeed \(Y\ge0\), and the bound at \(a=-2\) controls all fixed
+moments uniformly for large \(N\). For \(h>0\) replace \(Y\) by
+\((1-e^{-hY})/h\). The first two moments of this replacement converge
+by the display at \(h,2h\), and their errors relative to the original
+moments are \(O(h)\) in absolute value since
+\(0\le Y-(1-e^{-hY})/h\le hY^2/2\). Letting \(h\downarrow0\) gives
+the moments of the uniform law on \([1/4,3/8]\). The same exponential
+bound controls \(\mathbb E(Y^3e^Y)\), giving a uniform remainder in
+\[
+ \log\mathbb E e^{-aY}=-a\mathbb E Y+
+                 a^2\operatorname{Var}(Y)/2+O(|a|^3)
+ \qquad (a\to0).
+\]
+For \(0<X\to0\) take \(a=d_rL\), \(r=p,q\), and add with weights
+\(1/p,1/q\). The linear terms cancel, and
+\[
+ \log R_p(N)=\tfrac12(p+q)(8X)^2\operatorname{Var}(Y)+O(X^3)
+ \sim X^2/6 .
+\]
+This proves \eqref{eq:sharp} also when its right side tends to zero.
+Any sequence violating uniformity would have a subsequence in one
+of these regimes, a contradiction. Finally,
+\(b_r\) is positive and continuous up to infinity, and for each fixed
+\(N\) the norms are continuous in \(1/p\), including at the endpoints.
+This gives the stated comparison for all \(N\ge2\).
+\end{proof}
+
+\section{Instability with one weak point}
+
+A small coefficient can change the range at a fixed type. To see
+which depth detects it, couple one coordinate \(y\) to a block
+\(z\in\C^j\). The mixed terms of Theorem~\ref{thm:omega} and
+of the type-six example in \cite[\S VI]{WP} correspond to
+\((j,a)=(1,2)\) and \((2,1)\), respectively.
+
+\begin{corollary}\label{cor:jump}
+Let \(j,a,l\) be positive integers with \(j\le n-2\), \(ja\ge2\)
+and \(a+1<l\). Write
+\[
+ (z,y,\eta,w)\in\C^j\times\C\times\C^{n-j-2}\times\C,\qquad
+ R=\norm z^2+|y|^2+\norm\eta^2+|w|^2 .
+\]
+For \(\lambda\ge0\) the domains
+\[
+ G_\lambda=\{ |w|^2+\norm\eta^2+R^l+
+           \lambda\norm z^2|y|^{2a} < 2\operatorname{Re}w\}
+\]
+are bounded and pseudoconvex with real-analytic boundary. Their
+only weak point is the origin, of type \(2l\) and Levi corank \(j+1\).
+Their defining functions agree through degree \(2a+1\) there, yet
+\[
+ I(G_0)=(1,\infty),\qquad I(G_\lambda)=\{2\}\quad(\lambda>0).
+\]
+For \(\lambda>0\) both strong endpoint estimates fail.
+\end{corollary}
+
+Taking \(a=l-2\) preserves the jet of order \(2l-3\).
+This works for every \(l\ge4\) in dimension three and for every
+\(l\ge3\) in higher dimensions, taking \(j=1\) and \(j=2\), respectively.
+
+\begin{proof}
+Contraction towards the \(w\)-axis preserves membership, and the
+axis section is convex. On the closure
+\(R^l\le2\operatorname{Re}w-|w|^2\le1\).
+The radial derivative argument for \(D_*\) proves smoothness.
+The defining functions converge smoothly on a fixed ball containing
+all the closures as \(\lambda\downarrow0\), so the boundaries converge
+in \(C^\infty\) by the implicit function theorem. The term \(R^l\) is strictly
+plurisubharmonic off zero. At zero the null space in the complex tangent
+space consists of the \(z,y\) directions. The expansion of \(R^l\)
+contains the squares of all pure \(l\)-th powers, so the diagonal
+coefficient argument of Lemma~\ref{lem:type} gives the upper bound
+\(2l\), attained on the \(y\)-axis. For \(\lambda=0\) the domain is convex,
+so \cite{MS} gives the full range. The same convex comparison holds
+if the separate term \(\norm\eta^2\) is omitted at \(\lambda=0\),
+then with all tangential directions null at zero.
+
+Put \(u=\norm z^2\), \(v=|y|^2\) and
+\[
+ H_\lambda=u^l+v^l+\lambda uv^a+\norm\eta^2,\qquad
+ U_{t,\lambda}=\{H_\lambda<bt,\ |w-t|<t/2\}.
+\]
+Throughout \(G_\lambda\) one has \(H_\lambda\le2|w|\).
+On \(U_{t,\lambda}\) the positive terms of the defining function
+total at most \(C_l(bt+t^2)\) for \(bt,t<1\), whereas
+\(2\operatorname{Re}w>t\). Choose \(b>0\) and then \(t_0>0\)
+small depending only on \(l\). This gives
+\(U_{t,\lambda}\subset G_\lambda\) for \(0<t<t_0\), uniformly
+in \(\lambda\).
+
+Set
+\[
+ \alpha=ja,\qquad \sigma=1-(a+1)/l,\qquad
+ L=L_t=a^{-1}\log\max\{1,\lambda t^{-\sigma}\}.
+\]
+Imposing the constraints in \(H_\lambda<t\) separately, we get a
+\(z\)-ball of volume proportional to \(v^{-\alpha}\) where the mixed
+constraint binds. Thus \(m=y^{\alpha-1}\) makes the second moment logarithmic.
+Let \(T_{t,\lambda}\) be the compression in Lemma~\ref{lem:comp}
+for this monomial and \(U=U_{t,\lambda}\). For \(1\le p\le\infty\),
+\begin{equation}\label{eq:jump}
+ \norm{T_{t,\lambda}}_{p\to p}\asymp_{n,l}\frac{e^X}{1+X},
+ \qquad X=(\alpha-1)|1/2-1/p|\,L .
+\end{equation}
+Only the compressed norm is estimated from above.
+
+For \(1\le r<\infty\) set \(d=(\alpha-1)(r/2-1)\).
+Impose the four inequalities in \(H_\lambda<t\) separately and
+scale \(u,v\) by \(t^{1/l}\). At \(v=t^{1/l}x\), integration over
+the \(z\)-ball contributes a constant times
+\(t^{j/l}\min\{1,e^{-\alpha L}x^{-\alpha}\}\).
+Cutting at \(x=e^{-L}\) gives
+\begin{align*}
+ I_r(L)
+ &=\int_0^1 x^{(\alpha-1)r/2}\min\{1,e^{-\alpha L}x^{-\alpha}\}\dd x\\
+ &=e^{-\alpha L}\left(\frac{e^{-dL}}{\alpha+d}+\int_0^L e^{-ds}\dd s\right).
+\end{align*}
+Including the \(w\)-disk and the \(\eta\)-ball we obtain
+\begin{equation}\label{eq:scaled}
+ \norm m_{r,U}\asymp_{n,l}
+ t^{(n-j+(j+1)/l)/r+(\alpha-1)/(2l)} I_r(L)^{1/r}.
+\end{equation}
+Indeed for the lower bound shrink all tangential coordinates in
+the larger set by a fixed factor \(0<c<1\) with \(4c^2<b\).
+After taking roots the loss is \(c^{2(n-1)/r+\alpha-1}
+\ge c^{2(n-1)+\alpha-1}\). For fixed \(n,l\) there are only
+finitely many pairs \(j,a\).
+
+We also have \(E_{G_\lambda}(m)\asymp_{n,l}\norm m_{2,U}^2\).
+The power of \(t\) in the squared norm is \(n-j\sigma\).
+For \(s\ge t\), the weighted volume
+\(\int_{G_\lambda\cap\{|w|\le s\}} |m|^2\dV\) is at most
+\(C_{n,l}s^{n-j\sigma}I_2(L_{2s})\) by the same upper bound.
+The minimum in the integral gives
+\(I_2(L_{2s})\le(2s/t)^{j\sigma}I_2(L)\).
+The volume is therefore \(O_{n,l}((s/t)^n\norm m_{2,U}^2)\).
+As \(G_\lambda\subset\{\operatorname{Re}w>0\}\), the annular sum
+for \(m(2t/(t+w))^{n+1}\) now gives the upper bound on the cost.
+The lower bound follows by restriction.
+
+Finally,
+\[
+ I_r(L)\asymp_{n,l} e^{-\alpha L+\max(0,-d)L}
+                \frac{1+L}{1+|d|(1+L)} .
+\]
+For \(|d|\le1\), factor out \(e^{\max(0,-d)L}\) in the parentheses.
+The integral left over is comparable to \(L/(1+|d|L)\), and the
+first term supplies a positive lower bound for \(L\le1\). For \(d>1\) the
+parentheses are comparable to \(1/d\). For \(d<-1\), \(\alpha+d\ge
+(\alpha+1)/2\) and \(1<|d|\le(\alpha-1)/2\), so the first term suffices.
+For finite conjugate \(p,q\) and \(r=p,q\) we have
+\(|d|=r(\alpha-1)|1/2-1/p|\). Thus \(1+|d|(1+L)\) lies between
+\(1+X\) and \(C_{n,l}r(1+X)\). Taking \(r\)-th roots absorbs the
+factor \(r\). Now \eqref{eq:comp} and \eqref{eq:scaled} give
+\eqref{eq:jump} by cancellation of the powers of \(t\) and of the
+common factor \(e^{-\alpha L}(1+L)\). The endpoints follow by continuity
+for fixed \(t,\lambda\). The compressed norm stays bounded for
+\(t\ge\lambda^{1/\sigma}\) in the given interval. Below that depth
+\(X\) grows without bound as \(t\downarrow0\) for every fixed
+\(\lambda>0\) and \(p\ne2\), ruling out \eqref{eq:strong}.
+\end{proof}
+
+\section*{Verification and formalization}
+The accompanying script checks finite instances of the geometry,
+simplex formula, radial exponents, lower bounds and compression
+identity, as well as the variance calculation in
+Theorem~\ref{thm:transition}. All proofs above are analytic.
+
+The companion Lean~4 archive proves two-sided bounds for the ratio
+of the actual Lebesgue moments on \(\Om\) at fixed finite conjugate
+exponents \(p,q>1\), \(p\ne2\), for all sufficiently large \(N\)
+(\texttt{Bergman.ratio\_estimate}), and failure of uniform bounds
+for the corresponding rank-one maps
+(\texttt{Bergman.rank\_one\_failure}). The formalization is partial.
+In particular the identification with the Bergman projection,
+the endpoint and single-input results, the full geometric conclusions,
+compression, localization and the varying-exponent asymptotics are
+proved here analytically. The archive describes its scope in
+\texttt{SCOPE.md}.
 
 \subsection*{Author contributions and use of AI}
 Peiwei Wu and Qian Peng conceived the research program, shaped the mathematical framework and proof strategy, reviewed and revised the manuscript and the Lean 4 formalization scope, and take responsibility for the content of the paper. AI assistants (Antigravity and Codex) contributed to proof exploration, Lean 4 formalization, verification scripting, and manuscript drafting.
 
-\begin{thebibliography}{10}
+\begin{thebibliography}{99}
 \setlength{\itemsep}{3pt}
 \bibitem{Bar}
 D.~E. Barrett,
@@ -622,6 +982,12 @@ H.~P. Boas and E.~J. Straube,
 operator on domains in \(\C^n\) admitting a defining function that is
 plurisubharmonic on the boundary}, \emph{Math. Z.} \textbf{206}
 (1991), no.~1, 81--88.
+
+\bibitem{Cat}
+D.~Catlin,
+\doi{10.2307/1971347}{Subelliptic estimates for the \(\bar\partial\)-Neumann
+problem on pseudoconvex domains}, \emph{Ann. of Math.} (2)
+\textbf{126} (1987), no.~1, 131--191.
 
 \bibitem{CZ}
 \v{Z}.~\v{C}u\v{c}kovi\'c and Y.~E. Zeytuncu,
@@ -639,6 +1005,11 @@ L.~D. Edholm and J.~D. McNeal,
 \doi{10.1007/s12220-017-9777-4}{Bergman subspaces and subkernels:
 degenerate \(L^p\) mapping and zeroes}, \emph{J. Geom. Anal.}
 \textbf{27} (2017), no.~4, 2658--2683.
+
+\bibitem{Hor}
+L.~H\"ormander, \emph{An Introduction to Complex Analysis in Several
+Variables}, 3rd ed., North-Holland Mathematical Library, vol.~7,
+North-Holland, Amsterdam, 1990.
 
 \bibitem{KN}
 J.~J. Kohn and L. Nirenberg,
@@ -660,6 +1031,11 @@ projection on convex domains of finite type}, \emph{Duke Math. J.}
 A. Nagel, J.-P. Rosay, E.~M. Stein and S. Wainger,
 \doi{10.2307/1971487}{Estimates for the Bergman and Szeg\H{o} kernels
 in \(\C^2\)}, \emph{Ann. of Math.} (2) \textbf{129} (1989), no.~1, 113--149.
+
+\bibitem{WP}
+P.~Wu and Q.~Peng,
+\href{https://github.com/zxcipo753/bergman-szego-dichotomy-finite-type-reinhardt-domains/blob/e8f672cd3aea802667341c697222602982fbf2f8/main.tex}{The Bergman and Szeg\H{o} projections on finite-type Reinhardt domains},
+preprint (2026).
 
 \bibitem{Z}
 Y.~E. Zeytuncu,

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact finite checks for the two examples in main.tex. Python 3.8+.
+"""Exact finite checks for the estimates and examples in main.tex. Python 3.8+.
 
 Only the standard library is used. No network, data files or project imports.
 The universal and infinite-dimensional arguments are in the manuscript.
@@ -188,6 +188,14 @@ def compression():
         for i, j in product(range(2), repeat=2):
             assert P[i][j] == lam*m[i]*m[j]/mm
         assert F(mm, gg) <= lam <= 1
+        # Minimize over all lifts of coefficient one, independently
+        # of the projection matrix. These lifts are g + t*(h-2*g).
+        direction = tuple(y - 2*x for x, y in rows)
+        t = -F(dot(g, direction), dot(direction, direction))
+        minimizer = tuple(x + t*y for x, y in zip(g, direction))
+        assert dot(minimizer, direction) == 0
+        assert minimizer[:2] == m
+        assert lam * dot(minimizer, minimizer) == mm
         tested += 1
     print("Compression: %d exact finite Gram projections OK" % tested)
 
@@ -209,6 +217,51 @@ def normal_factor():
     print("Localization: peak series and shell sums in dimensions 3 through 17 OK")
 
 
+def transition_and_perturbations():
+    # Integrate 1,y,y^2 over the limiting interval for y/log N.
+    left, right = F(1, 4), F(3, 8)
+    mean, second = [(right**j-left**j) / (j*(right-left)) for j in (2, 3)]
+    variance = second - mean**2
+    assert 4 * 8**2 * variance / 2 == F(1, 6)
+    # The stationary point of s*(1-s)^(4N) is 1/(4N+1).
+    for n in (2, 3, 4, 31, 101, 2**40):
+        s = F(1, 4*n + 1)
+        assert (1-s) - 4*n*s == 0
+        assert s < F(1, 2*n) < 1
+
+    count = 0
+    for degree in range(3, 33):
+        for block, power in product((1, 2, 3, 7), range(1, degree-1)):
+            alpha = block * power
+            if alpha == 1:
+                continue
+            sigma = 1 - F(power+1, degree)
+            assert sigma > 0
+            # Two ends of the face X + power*Y = 1.
+            y0 = F(1, degree)
+            y1 = (1-y0) / power
+            assert y1-y0 == sigma/power
+            points = [(1-power*y, y) for y in (y0, y1)]
+            assert all(min(x, y) >= y0 for x, y in points)
+            # Check the volume cost when t is replaced by a larger scale.
+            assert F(block+1 + alpha-1, degree) + block*sigma == block
+
+            def cost(r):
+                return min(block*x + (1 + (alpha-1)*r/2)*y for x, y in points)
+
+            assert cost(F(2)) == block
+            for p in (F(6, 5), F(3, 2), F(2), F(17, 8), F(12), 2+F(1, 10**60)):
+                q = p/(p-1)
+                assert (p/2-1)/p + (q/2-1)/q == 0
+                delta = (alpha-1)*sigma/power * abs(F(1, 2) - 1/p)
+                assert block - cost(p)/p - cost(q)/q == delta
+                assert (block - cost(F(1)) - F(alpha-1, 2*degree)
+                        == (alpha-1)*sigma/(2*power))
+                count += 1
+    print("Transition variance, supremum critical points and %d perturbation cases OK"
+          % count)
+
+
 if __name__ == "__main__":
     geometry()
     simplex()
@@ -218,4 +271,5 @@ if __name__ == "__main__":
     certificates(endpoints)
     compression()
     normal_factor()
+    transition_and_perturbations()
     print("PASS. Finite checks only. See main.tex for the analytic proofs.")
